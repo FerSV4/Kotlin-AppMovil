@@ -5,6 +5,6 @@ fun saludar(nombreCompleto: String, saludo: String = "Hola,") {
 fun Genero(genero: String): String = "Genero: $genero"
 
 fun main() {
-    saludar(nombreCompleto = "Fernando Sejas")
-    println(Genero("Masculino"))
+    saludar(nombreCompleto = "Fernando Sejas") //Hola, Fernando Sejas
+    println(Genero("Masculino")) //Genero: Masculino
 }
