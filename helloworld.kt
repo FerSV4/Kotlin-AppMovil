@@ -1,3 +1,6 @@
+var nombre: String = "Fernando Sejas"
+var materia: String = "Aplicaciones Moviles"
+
 fun main() {
-    println("Hello, world!!!")
+    println("Hola $nombre \n$materia")
 }
